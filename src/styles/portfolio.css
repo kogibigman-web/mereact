@@ -1,0 +1,281 @@
+.portfolio {
+  width: 100%;
+  padding: 3rem 1.5rem;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.portfolio-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.portfolio-title {
+  font-size: 3rem;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(45deg, #00d4ff, #0099ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.portfolio-columns {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 1rem;
+  max-height: 500px;
+  align-items: stretch;
+}
+
+.portfolio-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  height: 100%;
+  overflow: hidden;
+}
+
+.left-column,
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.center-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+/* Left column items (2 images + 1 video split equally) */
+.left-column .portfolio-item,
+.right-column .portfolio-item {
+  flex: 1;
+  min-height: 0;
+}
+
+/* Center column items should be larger */
+.center-column .portfolio-item {
+  flex: 1;
+  min-height: 0;
+}
+
+.portfolio-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-height: 0;
+}
+
+.portfolio-box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 212, 255, 0.15);
+  transition: all 0.3s ease;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  background: #0f0f23;
+  cursor: pointer;
+  min-height: 100px;
+}
+
+.portfolio-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 212, 255, 0.3);
+  border-color: rgba(0, 212, 255, 0.6);
+}
+
+.portfolio-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  color: #00d4ff;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  text-shadow: 0 0 15px rgba(0, 212, 255, 0.8);
+  pointer-events: none;
+}
+
+.portfolio-box:hover .play-icon {
+  opacity: 1;
+}
+
+.portfolio-item-title {
+  font-size: 0.75rem;
+  color: #00d4ff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Large Desktop (1200px and up) */
+@media (min-width: 1200px) {
+  .portfolio {
+    padding: 4rem 2rem;
+  }
+
+  .portfolio-title {
+    font-size: 3rem;
+    margin-bottom: 3rem;
+  }
+
+  .portfolio-columns {
+    max-height: 550px;
+    gap: 1.5rem;
+  }
+
+  .portfolio-column {
+    gap: 1rem;
+  }
+
+  .portfolio-box {
+    min-height: 120px;
+  }
+
+  .portfolio-item-title {
+    font-size: 0.85rem;
+  }
+
+  .play-icon {
+    font-size: 2.8rem;
+  }
+}
+
+/* Tablet (768px to 1199px) */
+@media (max-width: 1199px) {
+  .portfolio-columns {
+    max-height: 450px;
+  }
+
+  .portfolio-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+  }
+}
+
+/* Small Tablets (600px to 767px) */
+@media (max-width: 767px) {
+  .portfolio {
+    padding: 2.5rem 1rem;
+  }
+
+  .portfolio-columns {
+    grid-template-columns: 1fr;
+    max-height: none;
+    gap: 1.5rem;
+  }
+
+  .portfolio-column {
+    max-height: 380px;
+    gap: 0.8rem;
+  }
+
+  .portfolio-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .portfolio-box {
+    min-height: 100px;
+  }
+
+  .portfolio-item-title {
+    font-size: 0.7rem;
+  }
+
+  .play-icon {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile (480px to 599px) */
+@media (max-width: 599px) {
+  .portfolio {
+    padding: 2rem 1rem;
+  }
+
+  .portfolio-columns {
+    grid-template-columns: 1fr;
+    max-height: none;
+    gap: 1.2rem;
+  }
+
+  .portfolio-column {
+    max-height: 320px;
+    gap: 0.7rem;
+  }
+
+  .portfolio-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .portfolio-box {
+    min-height: 80px;
+    border-radius: 8px;
+  }
+
+  .portfolio-item-title {
+    font-size: 0.65rem;
+  }
+
+  .play-icon {
+    font-size: 1.8rem;
+  }
+}
+
+/* Small Mobile (under 480px) */
+@media (max-width: 479px) {
+  .portfolio {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .portfolio-columns {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .portfolio-column {
+    max-height: 280px;
+    gap: 0.6rem;
+  }
+
+  .portfolio-title {
+    font-size: 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .portfolio-box {
+    min-height: 70px;
+    border-radius: 6px;
+    border-width: 1px;
+  }
+
+  .portfolio-item-title {
+    font-size: 0.6rem;
+  }
+
+  .play-icon {
+    font-size: 1.5rem;
+  }
+}
