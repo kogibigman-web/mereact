@@ -18,14 +18,21 @@ function Sidebar() {
       label: "LinkedIn",
       url: "https://www.linkedin.com/in/ryker-kogi-6200833b6/?lipi=urn%3Ali%3Apage%3Ad_flagship3_people%3Bx%2FMT2ePeTxe03K%2F3v8JASg%3D%3D",
     },
-    { icon: "f", label: "Facebook", url: "#" },
-    { icon: "📱", label: "Whatsapp", url: "#" },
+    {
+      icon: "f",
+      label: "Facebook",
+      url: "https://www.facebook.com/profile.php?id=100008395215283",
+    },
+    {
+      icon: "📱",
+      label: "Whatsapp",
+      url: "https://wa.me/message/J2YBZTM2JOMTK1",
+    },
     { icon: "📧", label: "Email", url: "mailto:kogibigman@gmail.com" },
   ];
 
   return (
     <aside className="sidebar flex flex-col justify-between box-shadow-lg-0px-10px-10px-gray-900">
-    
       <div className="mb-12">
         <Link
           to="home"
@@ -41,7 +48,6 @@ function Sidebar() {
         </Link>
       </div>
 
-    
       <nav className="flex-1">
         <div className="space-y-1">
           {navItems.map((item) => (

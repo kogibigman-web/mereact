@@ -11,7 +11,7 @@ function Hero() {
             <p className="text-sm font-semibold tracking-widest text-yellow-600 uppercase mb-2">
               Welcome to my portfolio
             </p>
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
+            <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
               KOGI RYKER SUPERIOR
             </h1>
           </div>
@@ -35,7 +35,7 @@ function Hero() {
           </p>
           <div className="flex flex-wrap gap-4 pt-6">
             <a
-              href="#portfolio"
+              href="https://harvoxx-gamma.vercel.app/"
               className="px-8 py-3 bg-yellow-600 hover:bg-yellow-500 text-black font-bold rounded-lg transition-all duration-300 transform hover:scale-105"
             >
               View My Work

@@ -1,9 +1,7 @@
-/* Layout container */
 .layout {
   display: flex;
 }
 
-/* SIDEBAR (STICKY FOREVER) */
 .sidebar {
   position: fixed;
   top: 0;
@@ -15,14 +13,11 @@
   padding: 20px;
 }
 
-/* RIGHT SIDE CONTENT */
 .content {
-  margin-left: 280px; /* MUST match sidebar width */
+  margin-left: 280px;
   width: calc(100% - 280px);
-  /*padding: 20px;*/
 }
 
-/* SECTIONS */
 section {
   min-height: 100vh;
   padding: 20px 0;
